@@ -1,0 +1,13 @@
+nextjs/node_modules/
+nextjs/.next/
+nextjs/out/
+nextjs/output/
+nextjs/.playwright-cli/
+nextjs/.env*
+!nextjs/.env.example
+
+# Local editor and OS files
+.vscode/
+.idea/
+*.log
+Thumbs.db
